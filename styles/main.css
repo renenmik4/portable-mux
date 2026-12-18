@@ -1,0 +1,9 @@
+/* configured for portable-mux (renenmik4) */
+:root {
+  --bg: #fafafa;
+  --fg: #18181b;
+}
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
