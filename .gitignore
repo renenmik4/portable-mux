@@ -1,0 +1,8 @@
+# portable-mux (renenmik4) local ignores
+Thumbs.db
+.env.*.local
+.direnv/
+.idea/
+node_modules/
+dist/
+.DS_Store
